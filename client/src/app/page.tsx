@@ -7,7 +7,7 @@ export default function Home() {
         <h1 className="text-5xl font-bold text-gray-800 mb-4">Notes App</h1>
         <p className="text-gray-600 mb-8">Manage your notes efficiently</p>
         <Link
-          href="/notes"
+          href="/note"
           className="inline-block bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium text-lg"
         >
           Go to Notes
